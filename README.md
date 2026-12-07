@@ -418,10 +418,11 @@ find <directory> -name <file_name>
 **Output:**
 <img width="435" height="206" alt="image" src="https://github.com/user-attachments/assets/013f45ff-45ae-4d4e-890c-52f7e5c48e6d" />
 
-Result:
 
-Linux commands are executed in the linux terminal successfully.
+
+
 
 
 
 ## Result
+Linux commands are executed in the linux terminal successfully.
